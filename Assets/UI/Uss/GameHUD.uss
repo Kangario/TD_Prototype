@@ -1,0 +1,474 @@
+/* Общий шрифт задаётся в теме GameHUD.tss. */
+:root {
+    --ink: #352116;
+    --umber: #69432a;
+    --red: #852e1b;
+    --ivory: #ffe9c7;
+    --brass: #d9b986;
+    --rule: rgba(96, 56, 27, 0.38);
+}
+
+Label, Button {
+    -unity-font-style: normal;
+    margin: 0;
+    padding: 0;
+    color: var(--ink);
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    -unity-text-align: middle-left;
+}
+
+Button, Button:hover, Button:focus, Button:active {
+    background-image: none;
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    transition-property: background-color, -unity-background-image-tint-color;
+    transition-duration: 0.12s;
+}
+
+#selection, #game-over {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.plaque Label {
+    color: var(--ivory);
+    text-shadow: 0 1px 2px #1a1009;
+    -unity-text-align: middle-center;
+}
+
+/* Цитадель */
+#hall-health {
+    display: none;
+    position: absolute;
+    top: 11px;
+    left: 12px;
+    width: 322px;
+    max-width: 33%;
+    height: 84px;
+    justify-content: center;
+    padding: 0 23px 5px 87px;
+}
+
+.pennant {
+    position: absolute;
+    left: 11px;
+    top: -1px;
+    width: 68px;
+    height: 92px;
+    align-items: center;
+    padding-top: 22px;
+}
+
+.pennant .keep {
+    width: 37px;
+    height: 37px;
+    -unity-background-image-tint-color: #4c3020;
+}
+
+.hall-heading, .vitality {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hall-heading Label {
+    font-size: 23px;
+    height: 32px;
+    width: 46%;
+    -unity-text-align: middle-left;
+}
+
+#hall-hp {
+    width: 52%;
+    font-size: 18px;
+    -unity-text-align: middle-right;
+}
+
+.vitality { margin-top: 1px; }
+.vitality .heart {
+    width: 17px;
+    height: 17px;
+    margin-right: 9px;
+    -unity-background-image-tint-color: #d36542;
+}
+
+#hall-track {
+    flex-grow: 1;
+    height: 9px;
+    background-color: #1d1713;
+    border-width: 1px;
+    border-color: #6c5641;
+    border-radius: 2px;
+}
+
+#hall-fill {
+    height: 100%;
+    background-color: #bc5032;
+    border-top-width: 1px;
+    border-top-color: #ec8961;
+    border-bottom-width: 1px;
+    border-bottom-color: #8e351e;
+}
+
+/* Волна и смена фазы */
+#game-hud {
+    position: absolute;
+    top: 11px;
+    left: 0;
+    right: 0;
+    align-items: center;
+}
+
+#wave-panel, #announcement {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 3px;
+}
+
+#wave-panel {
+    width: 287px;
+    max-width: 31%;
+    height: 67px;
+    padding-left: 21px;
+    padding-right: 21px;
+}
+
+.phase-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 6px;
+    -unity-background-image-tint-color: var(--brass);
+}
+
+#wave {
+    width: 101px;
+    height: 40px;
+    font-size: 24px;
+}
+
+.divider {
+    width: 1px;
+    height: 29px;
+    margin: 0 10px;
+    background-color: #92734e;
+}
+
+#timer {
+    width: 87px;
+    height: 42px;
+    font-size: 30px;
+}
+
+.battle #wave-panel { width: 188px; }
+.battle #timer, .battle .divider { display: none; }
+.battle .phase-icon { width: 29px; height: 29px; }
+
+#announcement {
+    display: none;
+    margin-top: 44px;
+    width: 388px;
+    max-width: 65%;
+    height: 88px;
+}
+
+#stage {
+    width: 255px;
+    height: 62px;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+.battle #stage { letter-spacing: 5px; color: #f4c08c; }
+.laurel { width: 34px; height: 46px; }
+.mirror { scale: -1 1; }
+
+#boss-hud {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    right: 0;
+    align-items: center;
+}
+#boss-panel { width: 320px; height: 65px; padding: 10px 26px 15px 26px; }
+#boss-title { font-size: 18px; color: var(--ivory); }
+#boss-track { height: 8px; margin-top: 5px; background-color: #251410; }
+#boss-fill { height: 100%; background-color: #cc5435; }
+#boss-alert {
+    width: 376px;
+    height: 84px;
+    margin-top: 18px;
+    font-size: 35px;
+    color: var(--ivory);
+    -unity-text-align: middle-center;
+    text-shadow: 0 2px 2px #341914;
+}
+
+/* Листы найма и очереди */
+#building-menu {
+    display: none;
+    position: absolute;
+    right: 8px;
+    top: 85px;
+    width: 374px;
+    max-width: 48%;
+    max-height: 82%;
+    padding: 26px 35px 38px 44px;
+}
+
+.menu-header {
+    flex-direction: row;
+    align-items: center;
+    height: 38px;
+    flex-shrink: 0;
+}
+
+.sun {
+    width: 25px;
+    height: 25px;
+    -unity-background-image-tint-color: var(--umber);
+}
+
+#building-title { font-size: 31px; margin-left: 10px; }
+#roster-title {
+    color: var(--umber);
+    font-size: 18px;
+    margin: 1px 0 10px 2px;
+}
+
+#close-menu {
+    position: absolute;
+    right: 34px;
+    top: 1px;
+    width: 50px;
+    height: 87px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#close-menu Label {
+    font-size: 28px;
+    color: var(--ivory);
+    margin-top: 7px;
+    height: 32px;
+}
+
+#close-menu .laurel { width: 22px; height: 30px; }
+#unit-preview {
+    height: 151px;
+    min-height: 55px;
+    margin-bottom: 8px;
+    background-color: #30271e;
+    border-color: #805e3e;
+    border-width: 1px;
+}
+
+#roster {
+    border-color: var(--rule);
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    padding: 5px 0;
+    min-height: 50px;
+    max-height: 159px;
+    margin-bottom: 9px;
+}
+
+#roster .unit-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    height: 45px;
+    padding: 0 14px 0 10px;
+    margin: 2px 0;
+    border-width: 1px;
+    border-color: transparent;
+}
+
+#roster .unit-row:hover, #roster .unit-row:focus {
+    background-color: rgba(107, 59, 21, 0.10);
+    border-color: var(--rule);
+}
+
+#roster .unit-row.selected {
+    background-color: rgba(109, 61, 27, 0.16);
+    border-color: var(--rule);
+    border-left-width: 3px;
+    border-left-color: var(--red);
+    padding-left: 8px;
+}
+
+#roster .unit-row:active { background-color: rgba(91, 36, 17, 0.25); }
+#roster .unit-icon { width: 29px; height: 29px; flex-shrink: 0; }
+.unit-fallback { -unity-background-image-tint-color: var(--umber); }
+#roster .unit-name {
+    flex-grow: 1;
+    margin: 0 10px;
+    font-size: 21px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#roster .selected Label { color: #672513; }
+#roster .pack-heading { color: var(--red); font-size: 16px; margin: 5px 10px; }
+#roster .pack-skill {
+    background-color: #342820;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    margin-left: 2px;
+}
+
+.marker {
+    width: 7px;
+    height: 7px;
+    margin-left: 14px;
+    rotate: 45deg;
+    border-width: 1px;
+    border-color: #997651;
+}
+.selected .marker { background-color: var(--red); border-color: var(--red); }
+
+#unit-stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    justify-content: space-between;
+}
+
+.stat, .trait {
+    flex-direction: row;
+    align-items: center;
+    height: 27px;
+    width: 47.5%;
+}
+.stat Label, .trait Label { font-size: 18px; }
+.stat Label { color: #593a25; }
+.stat .value { flex-grow: 1; -unity-text-align: middle-right; color: #2e190f; }
+
+.glyph {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    flex-shrink: 0;
+    -unity-background-image-tint-color: #674127;
+}
+
+.trait {
+    margin-top: 7px;
+    height: 33px;
+    width: 100%;
+    border-top-width: 1px;
+    border-color: var(--rule);
+}
+.trait Label { color: #672713; }
+.trait .keep { margin-left: 25px; }
+.glyph.heart, .glyph.drop { -unity-background-image-tint-color: var(--red); }
+.trait .bolt, .trait .keep, #stat-cost, #stat-hall,
+.portal .trait .drop, .portal #stat-life { display: none; }
+.portal .trait .bolt, .portal .trait .keep, .portal #stat-cost, .portal #stat-hall { display: flex; }
+
+#building-status {
+    margin-top: 5px;
+    color: #63341f;
+    -unity-text-align: middle-center;
+    font-size: 17px;
+    white-space: normal;
+}
+
+#hire, #restart, #build-farm, #sell-farm, #upgrade-farm {
+    height: 54px;
+    flex-shrink: 0;
+    color: var(--ivory);
+    font-size: 23px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-center;
+    text-shadow: 0 1px 1px #2b160b;
+    margin-top: 6px;
+    padding-bottom: 3px;
+}
+
+#gold-panel {
+    position: absolute;
+    left: 19px;
+    top: 101px;
+    height: 49px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 19px 3px 17px;
+}
+.gold-coin {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    border-width: 3px;
+    border-color: #ffe1a0 #ac6923 #955615 #e7a850;
+    background-color: #d59736;
+    margin-right: 8px;
+}
+#gold-balance { font-size: 20px; color: #ffda86; }
+#farm-income { font-size: 16px; color: var(--brass); margin-left: 9px; }
+#town-actions { flex-direction: row; flex-shrink: 0; justify-content: space-between; }
+#hire, #build-farm { width: 49%; font-size: 19px; letter-spacing: 0; }
+#build-farm, #sell-farm, #upgrade-farm { background-image: url("../Art/Seal.png"); }
+#build-farm:hover, #sell-farm:hover, #upgrade-farm:hover { -unity-background-image-tint-color: #ffe2b7; }
+#hire:disabled, #build-farm:disabled, #upgrade-farm:disabled { opacity: .48; }
+#farm-details { display: none; }
+#farm-next { margin: 8px 0; border-top-width: 1px; border-top-color: var(--rule); padding-top: 12px; }
+#farm-hint {
+    display: none;
+    position: absolute;
+    bottom: 24px;
+    align-self: center;
+    color: var(--ivory);
+    -unity-text-align: middle-center;
+    padding: 15px 30px 19px 30px;
+    white-space: normal;
+    max-width: 88%;
+}
+
+#close-menu:hover, #hire:hover, #restart:hover, #hire:focus, #restart:focus, #close-menu:focus {
+    -unity-background-image-tint-color: #ffe2b7;
+    color: white;
+}
+#close-menu:active, #hire:active, #restart:active {
+    -unity-background-image-tint-color: #d0ad86;
+}
+
+/* Поражение */
+#game-over {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(23, 15, 10, 0.76);
+}
+
+#defeat-panel {
+    width: 418px;
+    max-width: 92%;
+    padding: 89px 52px 43px 61px;
+    align-items: center;
+}
+
+#defeat-panel .bookmark {
+    position: absolute;
+    top: 0;
+    width: 56px;
+    height: 87px;
+    align-items: center;
+    padding-top: 24px;
+}
+
+.crossed { width: 33px; height: 33px; -unity-background-image-tint-color: var(--ivory); }
+#defeat-title { font-size: 41px; color: #592719; }
+#defeat-message { margin: 2px 0 14px; font-size: 21px; }
+.flourish { flex-direction: row; align-items: center; margin: 5px 0; }
+.flourish .sun { width: 17px; height: 17px; margin: 0 9px; }
+.rule { width: 83px; height: 1px; background-color: var(--rule); }
+#restart { width: 100%; }
+

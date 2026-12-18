@@ -1,0 +1,289 @@
+#skill-layer, #skill-choice {
+    position: absolute;
+    left: 0; right: 0; top: 0; bottom: 0;
+}
+
+#skill-choice {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(22, 16, 13, 0.78);
+}
+
+#skill-slots { flex-direction: row; align-items: center; justify-content: center; }
+#skill-choice { top: 83px; }
+#open-shop, #shop-buy, #close-shop {
+    background-image: url("../Art/Seal.png"); color: var(--ivory); height: 46px;
+    -unity-text-align: middle-center; padding-bottom: 2px;
+}
+#open-shop { position: absolute; top: 92px; left: 50%; margin-left: -75px; width: 150px; display: none; }
+#shop-book { width: 780px; max-width: 96%; height: 520px; max-height: 97%; padding: 33px 49px 39px 68px; }
+.shop-row { flex-direction: row; align-items: center; justify-content: space-between; }
+#shop-title { font-size: 32px; }
+#shop-gold { color: var(--red); font-size: 22px; }
+#close-shop { width: 108px; }
+#shop-tabs { margin: 8px 0; }
+#shop-tabs Button { height: 38px; width: 24%; -unity-text-align: middle-center; font-size: 17px; }
+#shop-tabs Button.selected, #shop-list .chosen { background-color: rgba(119,54,23,.22); }
+#shop-tabs Button:hover, #shop-list Button:hover { background-color: rgba(119,54,23,.12); }
+#shop-body { flex-grow: 1; flex-shrink: 1; align-items: stretch; min-height: 0; border-top-width: 1px; border-top-color: var(--rule); padding-top: 8px; }
+#shop-list { width: 46%; }
+#shop-info { width: 51%; justify-content: center; align-items: center; }
+#shop-description { width: 100%; align-items: center; }
+#shop-description .skill-description { height: 94px; font-size: 17px; }
+#shop-description .medallion { width: 65px; height: 65px; }
+#shop-result { font-size: 16px; color: var(--red); height: 25px; }
+#shop-buy { width: 200px; }
+#shop-buy:disabled { opacity: .52; }
+#shop-list .rank-card Label { font-size: 17px; }
+#shop-list #unity-dragger { background-color: var(--umber); background-image: none; }
+.skill-tile.Rare { border-color: #68bdec; }
+.skill-tile.Legendary { border-color: #ffaf26; }
+.skill-tile.Runes { border-color: #d69fff; }
+.medallion, .skill-tile, .skill-ghost {
+    background-color: #342820;
+    border-radius: 50%;
+    border-width: 2px;
+    border-color: var(--brass);
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.medallion { width: 94px; height: 94px; margin-bottom: 10px; }
+.skill-icon { width: 94%; height: 94%; -unity-background-scale-mode: scale-to-fit; }
+.skill-name, .skill-time, .skill-description, .take-skill {
+    -unity-text-align: middle-center;
+    white-space: normal;
+    width: 100%;
+}
+.skill-name { font-size: 27px; }
+.skill-time { font-size: 16px; color: var(--red); padding: 3px 0 9px 0; border-bottom-width: 1px; border-bottom-color: var(--rule); }
+.skill-description { font-size: 18px; flex-grow: 1; flex-shrink: 1; padding: 4px 0; }
+.take-skill { color: var(--ivory); font-size: 21px; width: 142px; height: 45px; }
+#skill-bag, #skill-slots, #skill-tip, #skill-feedback {
+    position: absolute;
+    display: none;
+}
+#skill-bag {
+    -unity-slice-top: 38;
+    -unity-slice-bottom: 42;
+    -unity-slice-left: 40;
+    -unity-slice-right: 40;
+    -unity-slice-scale: 0.5px;
+    right: 12px;
+    top: 92px;
+    max-height: 65%;
+    width: 105px;
+    padding: 12px 8px 18px 8px;
+}
+#skill-items { margin-top: 6px; }
+#weapon-items { flex-shrink: 0; align-items: center; }
+#weapon-items Label, #bag-skills-title { color: var(--ivory); -unity-text-align: middle-center; font-size: 16px; }
+#weapon-items .weapon-caption { font-size: 14px; }
+.weapon-item { align-items: center; width: 82px; padding: 3px 0; border-top-width: 1px; border-top-color: #806240; }
+.weapon-item:hover { background-color: rgba(227,183,116,.24); }
+.weapon-icon { width: 29px; height: 29px; -unity-background-scale-mode: scale-to-fit; }
+.weapon-Sword { background-image: url("../Art/Sword.png"); -unity-background-image-tint-color: #56321c; }
+.weapon-Bow { background-image: url("../Art/Archer.png"); }
+.weapon-Staff { background-image: url("../Art/Priest.png"); }
+.weapon-item .weapon-icon { background-color: var(--brass); border-radius: 4px; }
+#weapon-slot, #armory .armory-item {
+    flex-direction: row; justify-content: space-between; align-items: center;
+    height: 33px; padding: 0 7px; border-top-width: 1px; border-top-color: var(--rule);
+}
+#weapon-slot { justify-content: center; background-color: rgba(128,80,45,.1); }
+#weapon-slot Label { font-size: 16px; margin-left: 5px; }
+#weapon-slot:hover, #armory .armory-item:hover { background-color: rgba(135,55,23,.2); }
+#armory .armory-item Label { font-size: 16px; width: 72px; }
+#armory .armory-item:disabled { opacity: .55; }
+#armory { display: none; margin-bottom: 5px; }
+#armory .weapon-icon { width: 22px; height: 22px; }
+#skill-items .unity-scroll-view__content-container { align-items: center; }
+#skill-items .unity-scroller--vertical { width: 8px; margin-right: 5px; }
+#skill-items .unity-scroller__low-button, #skill-items .unity-scroller__high-button { display: none; }
+#skill-items #unity-tracker, #skill-items #unity-dragger {
+    background-image: none;
+    border-width: 0;
+    border-radius: 3px;
+    background-color: #211912;
+    width: 6px;
+}
+#skill-items #unity-dragger { background-color: #b9945e; }
+#skill-tray { position: absolute; bottom: 0; left: 0; right: 0; height: 180px; }
+#skill-tray.with-sheet { left: 342px; right: 117px; }
+#skill-slots { bottom: 15px; align-self: center; max-width: 98%; padding: 12px 22px 16px 22px; }
+.skill-owner { margin-right: 14px; max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+.skill-strip { flex-shrink: 1; }
+.skill-tile { width: 54px; height: 54px; margin: 3px; border-color: #9f7548; }
+.skill-tile:hover, .skill-tile.copying { border-color: #ffde89; background-color: #704128; }
+.skill-tile.empty-skill { color: var(--brass); font-size: 25px; background-color: #211b19; }
+.skill-count {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    border-radius: 50%; font-size: 21px; background-color: rgba(20, 11, 7, .75);
+}
+.copy-mark { position: absolute; top: -4px; right: -2px; background-color: #963c24; width: 18px; height: 18px; border-radius: 50%; }
+.skill-ghost { position: absolute; width: 60px; height: 60px; opacity: 0.88; }
+#skill-tip { width: 308px; padding: 22px 24px 26px 28px; right: 127px; bottom: 117px; }
+#skill-feedback {
+    bottom: 120px;
+    align-self: center;
+    color: var(--ivory);
+    padding: 13px 26px 17px 26px;
+    max-width: 98%;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+#character-sheet {
+    position: absolute;
+    display: none;
+    bottom: 12px;
+    left: 12px;
+    width: 322px;
+    padding: 21px 23px 19px 28px;
+}
+.hero-line {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 32px;
+}
+.hero-line Label { font-size: 16px; }
+.hero-line .sun { width: 24px; height: 24px; margin-right: 8px; }
+#hero-name { flex-grow: 1; font-size: 26px; }
+#hero-rank { font-size: 16px; color: var(--red); height: 23px; }
+#promote {
+    background-image: url("../Art/Seal.png");
+    height: 42px;
+    font-size: 17px;
+    color: var(--ivory);
+    -unity-text-align: middle-center;
+    padding-bottom: 2px;
+    text-shadow: 0 1px 1px #2b160b;
+}
+#promote:hover { -unity-background-image-tint-color: #ffda9c; }
+#promote:disabled { opacity: 0.65; }
+#rank-cancel { display: none; height: 26px; color: var(--red); -unity-text-align: middle-center; }
+#rank-cards { display: none; height: 200px; }
+.rank-card { flex-direction: row; align-items: center; height: 40px; flex-shrink: 0; font-size: 16px; }
+.rank-card .skill-icon { width: 34px; height: 34px; margin-right: 7px; }
+#rank-cards .rank-card:hover, #rank-cards .rank-card.chosen { background-color: rgba(134, 61, 27, 0.19); }
+#rank-cards .rank-card Label { font-size: 16px; }
+#rank-cards .rank-card.chosen Label { color: var(--red); }
+#rank-cards Scroller { background-color: rgba(87, 45, 23, 0.14); }
+#rank-cards .unity-scroller__low-button, #rank-cards .unity-scroller__high-button { display: none; }
+#rank-cards #unity-tracker { background-image: none; background-color: transparent; }
+#rank-cards #unity-dragger { background-image: none; background-color: var(--umber); border-radius: 3px; }
+#character-sheet.choosing .hero-heading, #character-sheet.choosing #hero-attributes { display: none; }
+#character-sheet.choosing #rank-cards, #character-sheet.choosing #rank-cancel { display: flex; }
+#character-sheet.choosing #hero-hint { height: 64px; }
+#hero-level, #hero-points { color: var(--red); font-size: 19px; }
+#hero-xp-track {
+    background-color: #38281c;
+    height: 21px;
+    border-color: #8a633a;
+    border-width: 1px;
+}
+#hero-xp-fill { position: absolute; height: 100%; background-color: #947032; }
+#hero-xp {
+    color: var(--ivory);
+    -unity-text-align: middle-center;
+    text-shadow: 0 1px 2px #1a1009;
+    font-size: 15px;
+}
+.hero-heading { margin-top: 5px; border-bottom-width: 1px; border-bottom-color: var(--rule); }
+.hero-heading Label { font-size: 19px; }
+.attribute-name { width: 104px; }
+.hero-line .attribute-effect { flex-grow: 1; color: var(--umber); font-size: 14px; }
+.hero-line .attribute-value { width: 36px; font-size: 18px; -unity-text-align: middle-center; }
+Button.attribute-add, Button.attribute-add:hover, Button.attribute-add:active {
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+    background-color: var(--red);
+    color: var(--ivory);
+    -unity-text-align: middle-center;
+    font-size: 20px;
+}
+Button.attribute-add:hover { background-color: #b74926; }
+Button.attribute-add:disabled { opacity: 0.36; }
+#hero-hint {
+    white-space: normal;
+    height: 40px;
+    -unity-text-align: middle-center;
+    color: var(--umber);
+    font-size: 14px;
+    border-top-width: 1px;
+    border-top-color: var(--rule);
+}
+.skill-SecondWind { background-image: url("../Art/Skills/SecondWind.png"); }
+.skill-TrueNameRune { background-image: url("../Art/Skills/FocusRune.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-ResonanceRune { background-image: url("../Art/Skills/ResonanceRune.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-BastionRune { background-image: url("../Art/Skills/UlRune.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-ContingencyRune { background-image: url("../Art/Skills/NecroRune.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-OathRune { background-image: url("../Art/Skills/KyazRune.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-RiftRune { background-image: url("../Art/Skills/NecroRune.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-WishRune { background-image: url("../Art/Skills/FocusRune.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-Haste { background-image: url("../Art/Skills/Blessing.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-Riposte { background-image: url("../Art/Skills/HiddenStrike.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Protection { background-image: url("../Art/Skills/Fortress.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-CallLightning { background-image: url("../Art/Skills/ChainLightning.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-Guardian { background-image: url("../Art/Skills/SpiritGuardians.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-Slow { background-image: url("../Art/Skills/YounStun.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-SoulSiphon { background-image: url("../Art/Skills/Domination.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-Rage { background-image: url("../Art/Skills/SecondWind.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-Counterspell { background-image: url("../Art/Skills/Invisibility.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-Gust { background-image: url("../Art/Skills/AsgarWave.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-ForceWall { background-image: url("../Art/Skills/Barricade.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-ForkedLightning { background-image: url("../Art/Skills/ChainLightning.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-Elemental { background-image: url("../Art/Skills/SummonSlime.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-DeathCircle { background-image: url("../Art/Skills/FireField.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Shadow { background-image: url("../Art/Skills/Invisibility.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-HeroesFeast { background-image: url("../Art/Skills/Heal.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-BanishingSmite { background-image: url("../Art/Skills/DeathTouch.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-HoldMonster { background-image: url("../Art/Skills/Vines.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Constitution { background-image: url("../Art/Skills/SecondWind.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-SleightOfHand { background-image: url("../Art/Skills/MultiAttack.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Perception { background-image: url("../Art/Skills/Invisibility.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-TrueStrike { background-image: url("../Art/Skills/HiddenStrike.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-ShieldBash { background-image: url("../Art/Skills/Fortress.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-MageArmor { background-image: url("../Art/Skills/Fortress.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Mockery { background-image: url("../Art/Skills/YounStun.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-Survival { background-image: url("../Art/Skills/SummonSlime.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-Grapple { background-image: url("../Art/Skills/Vines.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-HuntersMark { background-image: url("../Art/Skills/SniperShot.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Thunderwave { background-image: url("../Art/Skills/AsgarWave.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-MirrorImage { background-image: url("../Art/Skills/Echo.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-Inspiration { background-image: url("../Art/Skills/Blessing.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-EnsnaringStrike { background-image: url("../Art/Skills/Vines.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-SacredFlame { background-image: url("../Art/Skills/FireField.png"); -unity-background-image-tint-color: #b7ffad; }
+.skill-BrandingSmite { background-image: url("../Art/Skills/DeathTouch.png"); -unity-background-image-tint-color: #efa2ff; }
+.skill-FalseLife { background-image: url("../Art/Skills/Heal.png"); -unity-background-image-tint-color: #a3ecff; }
+.skill-Alacrity { background-image: url("../Art/Skills/Blessing.png"); -unity-background-image-tint-color: #ffbb88; }
+.skill-Echo { background-image: url("../Art/Skills/Echo.png"); }
+.skill-FocusRune { background-image: url("../Art/Skills/FocusRune.png"); }
+.skill-WarMaster { background-image: url("../Art/Skills/WarMaster.png"); }
+.skill-HiddenStrike { background-image: url("../Art/Skills/HiddenStrike.png"); }
+.skill-Vines { background-image: url("../Art/Skills/Vines.png"); }
+.skill-Domination { background-image: url("../Art/Skills/Domination.png"); }
+.skill-Invisibility { background-image: url("../Art/Skills/Invisibility.png"); }
+.skill-Fortress { background-image: url("../Art/Skills/Fortress.png"); }
+.skill-FireField { background-image: url("../Art/Skills/FireField.png"); }
+.skill-Heal { background-image: url("../Art/Skills/Heal.png"); }
+.skill-Blessing { background-image: url("../Art/Skills/Blessing.png"); }
+.skill-DeathTouch { background-image: url("../Art/Skills/DeathTouch.png"); }
+.skill-SpiritGuardians { background-image: url("../Art/Skills/SpiritGuardians.png"); }
+.skill-Dodge { background-image: url("../Art/Skills/Dodge.png"); }
+.skill-MultiAttack { background-image: url("../Art/Skills/MultiAttack.png"); }
+.skill-LongReach { background-image: url("../Art/Skills/LongReach.png"); }
+.skill-KyazRune { background-image: url("../Art/Skills/KyazRune.png"); }
+.skill-NecroRune { background-image: url("../Art/Skills/NecroRune.png"); }
+.skill-UlRune { background-image: url("../Art/Skills/UlRune.png"); }
+.skill-YounStun { background-image: url("../Art/Skills/YounStun.png"); }
+.skill-AsgarWave { background-image: url("../Art/Skills/AsgarWave.png"); }
+.skill-ChainLightning { background-image: url("../Art/Skills/ChainLightning.png"); }
+.skill-Bleeding { background-image: url("../Art/Skills/Bleeding.png"); }
+.skill-Poison { background-image: url("../Art/Skills/Poison.png"); }
+.skill-SniperShot { background-image: url("../Art/Skills/SniperShot.png"); }
+.skill-Barricade { background-image: url("../Art/Skills/Barricade.png"); }
+.skill-SummonSlime { background-image: url("../Art/Skills/SummonSlime.png"); }

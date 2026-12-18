@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Uss/Artwork.uss" />
+    <Style src="../Uss/MainMenu.uss" />
+    <ui:VisualElement class="menu">
+        <ui:VisualElement class="banner">
+            <ui:VisualElement class="lining">
+                <ui:VisualElement class="crest">
+                    <ui:VisualElement class="laurel" />
+                    <ui:VisualElement class="keep" />
+                    <ui:VisualElement class="laurel mirrored" />
+                </ui:VisualElement>
+                <ui:Label text="CITADEL" class="title" />
+                <ui:VisualElement class="divider">
+                    <ui:VisualElement class="line" />
+                    <ui:Label text="TOWER DEFENSE" class="subtitle" />
+                    <ui:VisualElement class="line" />
+                </ui:VisualElement>
+                <ui:Button name="start-game" text="Start Game" class="seal" />
+                <ui:Button name="quit-game" text="Quit Game" class="plaque" />
+                <ui:VisualElement class="sun" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

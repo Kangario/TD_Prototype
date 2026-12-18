@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14dcbf34eb14662b9c735e5f1794bd2, type: 3}
+  m_Name: Troll
+  m_EditorClassIdentifier: Game.View::Game.View.UnitDefinition
+  title: Troll
+  icon: {fileID: 2800000, guid: eca0d6fdbc8646578480e39d70adc5fd, type: 3}
+  prefab: {fileID: 143816, guid: 2e6391b851bd6104aa35c25d824e40b1, type: 3}
+  health: 250
+  speed: 2
+  damage: 26
+  aggroRadius: 4
+  attackRadius: 1.7
+  attackSpeed: 0.7
+  attackSkillCooldown: 4
+  healCooldown: 8
+  lifeSteal: 0
+  townHallDamage: 80
+  energyCost: 32
+  firstWave: 10
+  halfBudget: 1

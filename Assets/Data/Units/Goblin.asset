@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14dcbf34eb14662b9c735e5f1794bd2, type: 3}
+  m_Name: Goblin
+  m_EditorClassIdentifier: Game.View::Game.View.UnitDefinition
+  title: Goblin
+  icon: {fileID: 2800000, guid: c4dcffdfde4744fc836ad4216a30c29e, type: 3}
+  prefab: {fileID: 193048, guid: be3cbaf02f5437e4a8956b882b64ad92, type: 3}
+  health: 35
+  speed: 3
+  damage: 6
+  aggroRadius: 4
+  attackRadius: 1.1
+  attackSpeed: 1.1
+  attackSkillCooldown: 4
+  healCooldown: 8
+  lifeSteal: 0
+  townHallDamage: 25
+  energyCost: 2
+  firstWave: 1

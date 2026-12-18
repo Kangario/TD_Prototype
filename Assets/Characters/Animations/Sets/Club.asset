@@ -13,5 +13,16 @@ MonoBehaviour:
   m_Name: Club
   m_EditorClassIdentifier: Assembly-CSharp::UnitAnimationSet
   controller: {fileID: 22100000, guid: c7cf4ccd2634e654ca5ae8c3d1c8f932, type: 2}
+  weapon: 1
   walkSpeed: 1.0554605
-  runSpeed: 4.1595254
+  runSpeed: 4.159525
+  blendSpeeds:
+  - 1.0554605
+  - 1.186373
+  - 1.3574346
+  - 1.5765882
+  - 1.8581206
+  - 2.2221656
+  - 2.6960404
+  - 3.3202372
+  - 4.159525

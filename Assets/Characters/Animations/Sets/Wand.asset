@@ -15,3 +15,13 @@ MonoBehaviour:
   controller: {fileID: 22100000, guid: 973a3e38ee1a9c4419cd9b751cb6d801, type: 2}
   walkSpeed: 1.5888745
   runSpeed: 3.739065
+  blendSpeeds:
+  - 1.5888745
+  - 1.7337768
+  - 1.9070343
+  - 2.1109254
+  - 2.348935
+  - 2.6250842
+  - 2.944532
+  - 3.3133416
+  - 3.739065

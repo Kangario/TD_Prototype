@@ -1,0 +1,44 @@
+/* Панель скорости игры (GameSpeed.cs): справа сверху, напротив цитадели. Подложка - .plaque из Artwork.uss. */
+#speed-panel {
+    position: absolute;
+    top: 11px;
+    right: 12px;
+    height: 67px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 21px 3px 19px;
+}
+
+#speed-panel .speed-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 7px;
+    -unity-background-image-tint-color: var(--brass);
+}
+
+#speed-panel .speed-step {
+    min-width: 42px;
+    height: 34px;
+    margin: 0 1px;
+    padding: 0 4px 2px 4px;
+    border-radius: 5px;
+    font-size: 20px;
+    color: #e3c99e;
+    text-shadow: 0 1px 2px #1a1009;
+    -unity-text-align: middle-center;
+}
+
+#speed-panel .speed-step:hover {
+    color: white;
+    background-color: rgba(255, 233, 199, 0.14);
+}
+
+#speed-panel .speed-step.selected {
+    color: #2e190f;
+    background-color: var(--brass);
+    text-shadow: none;
+}
+
+#speed-panel .speed-step:active {
+    background-color: #c9a46f;
+}

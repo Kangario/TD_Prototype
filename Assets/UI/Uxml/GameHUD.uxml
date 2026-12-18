@@ -1,0 +1,163 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Uss/GameHUD.uss" />
+    <Style src="../Uss/Artwork.uss" />
+    <Style src="../Uss/GameSpeed.uss" />
+    <Style src="../Uss/Skills.uss" />
+    <ui:VisualElement name="selection" picking-mode="Ignore" />
+    <ui:VisualElement name="hall-health" class="plaque" picking-mode="Ignore">
+        <ui:VisualElement class="pennant" picking-mode="Ignore">
+            <ui:VisualElement class="keep" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="hall-heading" picking-mode="Ignore">
+            <ui:Label text="Citadel" picking-mode="Ignore" />
+            <ui:Label name="hall-hp" text="1000 / 1000" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="vitality" picking-mode="Ignore">
+            <ui:VisualElement class="heart" picking-mode="Ignore" />
+            <ui:VisualElement name="hall-track" picking-mode="Ignore">
+                <ui:VisualElement name="hall-fill" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="gold-panel" class="plaque" picking-mode="Ignore">
+        <ui:VisualElement class="gold-coin" picking-mode="Ignore" />
+        <ui:Label name="gold-balance" text="150 gold" picking-mode="Ignore" />
+        <ui:Label name="farm-income" picking-mode="Ignore" />
+    </ui:VisualElement>
+    <ui:VisualElement name="game-hud" picking-mode="Ignore">
+        <ui:VisualElement name="wave-panel" class="plaque" picking-mode="Ignore">
+            <ui:VisualElement class="phase-icon" picking-mode="Ignore" />
+            <ui:Label name="wave" text="Wave 0" picking-mode="Ignore" />
+            <ui:VisualElement class="divider" picking-mode="Ignore" />
+            <ui:Label name="timer" text="00:10" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="announcement" class="plaque" picking-mode="Ignore">
+            <ui:VisualElement class="laurel mirror" picking-mode="Ignore" />
+            <ui:Label name="stage" text="Preparation" picking-mode="Ignore" />
+            <ui:VisualElement class="laurel" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="boss-hud" picking-mode="Ignore">
+        <ui:VisualElement name="boss-panel" class="plaque" picking-mode="Ignore">
+            <ui:Label name="boss-title" picking-mode="Ignore" />
+            <ui:VisualElement name="boss-track" picking-mode="Ignore">
+                <ui:VisualElement name="boss-fill" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="boss-alert" class="seal" text="Boss incoming!" picking-mode="Ignore" />
+    </ui:VisualElement>
+    <ui:VisualElement name="building-menu" class="folio">
+        <ui:VisualElement class="menu-header">
+            <ui:VisualElement class="sun" />
+            <ui:Label name="building-title" text="Citadel" />
+        </ui:VisualElement>
+        <ui:Label name="roster-title" text="Recruitment" />
+        <ui:Button name="close-menu" class="bookmark" tooltip="Close (Esc)">
+            <ui:Label text="×" picking-mode="Ignore" />
+            <ui:VisualElement class="laurel" picking-mode="Ignore" />
+        </ui:Button>
+        <ui:Image name="unit-preview" scale-mode="ScaleToFit" />
+        <ui:ScrollView name="roster" horizontal-scroller-visibility="Hidden" />
+        <ui:VisualElement name="unit-stats">
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph heart" /><ui:Label text="Health" /><ui:Label class="value" name="stat-health" /></ui:VisualElement>
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph sword" /><ui:Label text="Damage" /><ui:Label class="value" name="stat-damage" /></ui:VisualElement>
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph speed" /><ui:Label text="Speed" /><ui:Label class="value" name="stat-speed" /></ui:VisualElement>
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph hourglass" /><ui:Label text="Attacks/s" /><ui:Label class="value" name="stat-rate" /></ui:VisualElement>
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph eye" /><ui:Label text="Aggro" /><ui:Label class="value" name="stat-aggro" /></ui:VisualElement>
+            <ui:VisualElement class="stat"><ui:VisualElement class="glyph range" /><ui:Label text="Range" /><ui:Label class="value" name="stat-reach" /></ui:VisualElement>
+            <ui:VisualElement class="trait">
+                <ui:VisualElement class="glyph drop" /><ui:Label class="value" name="stat-life" />
+                <ui:VisualElement class="glyph bolt" /><ui:Label class="value" name="stat-cost" />
+                <ui:VisualElement class="glyph keep" /><ui:Label class="value" name="stat-hall" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="armory" />
+        <ui:VisualElement name="town-actions">
+            <ui:Button name="hire" class="seal" text="Recruit" />
+            <ui:Button name="build-farm" class="seal" text="Farm  50" />
+        </ui:VisualElement>
+        <ui:VisualElement name="farm-details">
+            <ui:Label name="farm-next" />
+            <ui:Button name="upgrade-farm" class="seal" />
+            <ui:Button name="sell-farm" class="seal" text="Sell for 25 gold" />
+        </ui:VisualElement>
+        <ui:Label name="building-status" />
+    </ui:VisualElement>
+    <ui:Label name="farm-hint" class="plaque" picking-mode="Ignore" />
+    <ui:VisualElement name="skill-layer" picking-mode="Ignore">
+        <ui:VisualElement name="skill-bag" class="plaque">
+            <ui:VisualElement name="weapon-items" />
+            <ui:Label text="Skills" name="bag-skills-title" />
+            <ui:ScrollView name="skill-items" horizontal-scroller-visibility="Hidden" />
+        </ui:VisualElement>
+        <ui:VisualElement name="character-sheet" class="folio">
+            <ui:VisualElement class="hero-line">
+                <ui:VisualElement class="sun" />
+                <ui:Label name="hero-name" />
+                <ui:Label name="hero-level" />
+            </ui:VisualElement>
+            <ui:Label name="hero-rank" />
+            <ui:Button name="weapon-slot">
+                <ui:VisualElement name="equipped-icon" class="weapon-icon" picking-mode="Ignore" />
+                <ui:Label name="equipped-name" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:VisualElement class="hero-line">
+                <ui:Label name="hero-health" />
+                <ui:Label name="hero-armor" />
+                <ui:Label name="hero-damage" />
+            </ui:VisualElement>
+            <ui:VisualElement name="hero-xp-track">
+                <ui:VisualElement name="hero-xp-fill" />
+                <ui:Label name="hero-xp" />
+            </ui:VisualElement>
+            <ui:VisualElement class="hero-line hero-heading">
+                <ui:Label text="Attributes" />
+                <ui:Label name="hero-points" />
+            </ui:VisualElement>
+            <ui:VisualElement name="hero-attributes" />
+            <ui:ScrollView name="rank-cards" mode="Vertical" />
+            <ui:Label name="hero-hint" />
+            <ui:Button name="promote" class="seal" />
+            <ui:Button name="rank-cancel" text="Cancel" />
+        </ui:VisualElement>
+        <ui:VisualElement name="skill-tray" picking-mode="Ignore">
+            <ui:VisualElement name="skill-slots" class="plaque" />
+            <ui:Label name="skill-feedback" class="plaque" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="skill-tip" class="folio" picking-mode="Ignore" />
+        <ui:Button name="open-shop" text="Skill shop" class="seal" />
+        <ui:VisualElement name="skill-choice">
+            <ui:VisualElement name="shop-book" class="folio">
+                <ui:VisualElement class="shop-row">
+                    <ui:Label text="Skill shop" name="shop-title" />
+                    <ui:Label name="shop-gold" />
+                    <ui:Button name="close-shop" text="Close" class="seal" />
+                </ui:VisualElement>
+                <ui:VisualElement name="shop-tabs" class="shop-row" />
+                <ui:VisualElement name="shop-body" class="shop-row">
+                    <ui:ScrollView name="shop-list" mode="Vertical" />
+                    <ui:VisualElement name="shop-info">
+                        <ui:VisualElement name="shop-description" />
+                        <ui:Button name="shop-buy" class="seal" />
+                        <ui:Label name="shop-result" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="game-over">
+        <ui:VisualElement name="defeat-panel" class="folio">
+            <ui:VisualElement class="bookmark" picking-mode="Ignore">
+                <ui:VisualElement class="crossed" />
+            </ui:VisualElement>
+            <ui:Label name="defeat-title" text="Defeat" />
+            <ui:VisualElement class="flourish">
+                <ui:VisualElement class="rule" />
+                <ui:VisualElement class="sun" />
+                <ui:VisualElement class="rule" />
+            </ui:VisualElement>
+            <ui:Label name="defeat-message" text="The citadel has fallen." />
+            <ui:Button name="restart" class="seal" text="Restart" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

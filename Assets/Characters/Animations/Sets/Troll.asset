@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b6ee502d3f211b41855b3ead3ae983f, type: 3}
+  m_Name: Troll
+  m_EditorClassIdentifier: Game.Characters::UnitAnimationSet
+  controller: {fileID: 22100000, guid: 3be50742300d4ee41af0db9680baa9c4, type: 2}
+  walkSpeed: 10.386379
+  runSpeed: 36.619297
+  blendSpeeds:
+  - 10.386379
+  - 12.007277
+  - 13.913501
+  - 16.1508
+  - 20.443203
+  - 24.547247
+  - 28.591291
+  - 32.711823
+  - 36.619297

@@ -1,0 +1,18 @@
+/* Подложки и эмблемы. Иконки юнитов задаются в UnitDefinition. */
+.plaque { background-image: url("../Art/Plaque.png"); }
+.folio { background-image: url("../Art/Folio.png"); }
+.pennant { background-image: url("../Art/Pennant.png"); }
+.bookmark, #close-menu { background-image: url("../Art/Bookmark.png"); }
+.seal, #hire, #restart { background-image: url("../Art/Seal.png"); }
+.laurel { background-image: url("../Art/Laurel.png"); }
+.keep { background-image: url("../Art/Keep.png"); }
+.heart { background-image: url("../Art/Heart.png"); }
+.sun, .unit-fallback { background-image: url("../Art/Sun.png"); }
+.hourglass, .phase-icon { background-image: url("../Art/Hourglass.png"); }
+.crossed, .battle .phase-icon { background-image: url("../Art/Battle.png"); }
+.sword { background-image: url("../Art/Sword.png"); }
+.speed { background-image: url("../Art/Speed.png"); }
+.eye { background-image: url("../Art/Eye.png"); }
+.range { background-image: url("../Art/Range.png"); }
+.drop { background-image: url("../Art/Drop.png"); }
+.bolt { background-image: url("../Art/Bolt.png"); }

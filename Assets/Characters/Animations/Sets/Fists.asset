@@ -14,4 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnitAnimationSet
   controller: {fileID: 22100000, guid: f00997e23b0392d4aaa5be1e111b434c, type: 2}
   walkSpeed: 0.32466117
-  runSpeed: 2.947854
+  runSpeed: 2.9478533
+  blendSpeeds:
+  - 0.32466117
+  - 0.38628998
+  - 0.4676138
+  - 0.57686645
+  - 0.7276919
+  - 0.94416356
+  - 1.2742429
+  - 1.8297234
+  - 2.9478533

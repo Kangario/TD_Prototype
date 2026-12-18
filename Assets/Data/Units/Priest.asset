@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14dcbf34eb14662b9c735e5f1794bd2, type: 3}
+  m_Name: Priest
+  m_EditorClassIdentifier: Game.View::Game.View.UnitDefinition
+  title: Priest
+  icon: {fileID: 2800000, guid: 32894190835844019cc9021a085e638d, type: 3}
+  prefab: {fileID: 1965107420363712, guid: b8b1f673afe204743824d4094dc4d7ca, type: 3}
+  health: 100
+  speed: 4.5
+  damage: 16
+  aggroRadius: 6
+  attackRadius: 4.5
+  attackSpeed: 0.95
+  attackSkillCooldown: 4
+  healCooldown: 5
+  lifeSteal: 0.1
+  townHallDamage: 0
+  energyCost: 1

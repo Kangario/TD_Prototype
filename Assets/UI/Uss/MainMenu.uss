@@ -1,0 +1,78 @@
+.menu {
+    flex-grow: 1;
+    background-color: rgba(20, 12, 6, 0.10);
+    padding-left: 8%;
+}
+
+.banner, .lining {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-color: #b8925d;
+}
+
+.banner {
+    width: 386px;
+    max-width: 94%;
+    background-color: rgba(26, 19, 16, 0.91);
+}
+
+.lining {
+    width: 96%;
+    border-color: rgba(220, 180, 125, 0.36);
+}
+
+.crest, .divider {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.crest { height: 14%; max-height: 94px; }
+.keep { width: 72px; height: 72px; -unity-background-image-tint-color: #ffe3ab; }
+.laurel {
+    width: 44px;
+    height: 64px;
+    rotate: -70deg;
+    margin: 22px 6px 0;
+}
+.mirrored { scale: -1 1; rotate: 70deg; }
+
+.title, .subtitle, .menu Button {
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+    -unity-font-style: normal;
+    text-shadow: 0 2px 3px rgba(10, 6, 1, 0.8);
+}
+
+.title { color: #ffeaca; font-size: 68px; letter-spacing: 4px; }
+.subtitle { color: #e2bf85; font-size: 16px; letter-spacing: 3px; margin: 0 12px; }
+.line { width: 46px; height: 1px; background-color: #b59258; }
+.divider { margin-bottom: 42px; }
+
+.menu Button {
+    width: 282px;
+    max-width: 90%;
+    height: 62px;
+    background-color: transparent;
+    border-width: 0;
+    color: #fff0d4;
+    font-size: 28px;
+    letter-spacing: 1px;
+    transition-property: scale, color, -unity-background-image-tint-color;
+    transition-duration: 140ms;
+    -unity-background-image-tint-color: #d9cebd;
+}
+
+.menu #quit-game { margin-top: 12px; }
+.menu Button:hover, .menu Button:focus {
+    scale: 1.045;
+    color: white;
+    -unity-background-image-tint-color: white;
+}
+.menu Button:active { scale: 0.97; }
+.menu Button:disabled { opacity: 0.75; }
+.menu .sun { width: 32px; height: 32px; margin-top: 32px; -unity-background-image-tint-color: #d1ad75; }

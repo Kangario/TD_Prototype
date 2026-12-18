@@ -1,0 +1,723 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8e4776df3cfa443bbdd3ae35230929, type: 3}
+  m_Name: SkillVfxLibrary
+  m_EditorClassIdentifier: Game.View::Game.View.SkillVfxLibrary
+  skills:
+  - skill: 0
+    cast:
+      prefab: {fileID: 9017484664307500583, guid: 1245b8d2997d5b34fb1637be70a7eb05, type: 3}
+      scale: 0.8
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 7131401307255788800, guid: 4d9a3b35b3bc07649b697df7fb497b6d, type: 3}
+      scale: 0.5
+      height: 0
+    loopAt: 0
+  - skill: 1
+    cast:
+      prefab: {fileID: 7761031033666763820, guid: 1eb833340b41fb444b576c4dced8d4dc, type: 3}
+      scale: 1
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 2
+    cast:
+      prefab: {fileID: 3377181292992421420, guid: 48c5715f9603c3842a353516a8baefbb, type: 3}
+      scale: 0.5
+      height: 0.05
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 3
+    cast:
+      prefab: {fileID: 7155335147208632822, guid: 97c43495f80a3244fad1301dfafbe252, type: 3}
+      scale: 1
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 4
+    cast:
+      prefab: {fileID: 2715471840370901047, guid: df9374346b76e444dbbb2b019de4da25, type: 3}
+      scale: 0.5
+      height: 1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 5
+    cast:
+      prefab: {fileID: 8915312667134092580, guid: 8a43d9f68490c374a93a9e8085555c02, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 7986504087968017091, guid: 12a56ee4630040c4eb17ae9707ed4cef, type: 3}
+      scale: 0.75
+      height: 0.05
+    loopAt: 1
+  - skill: 6
+    cast:
+      prefab: {fileID: 3744133877081091469, guid: a2a060732547fe64581bb0cb3c2bdf1d, type: 3}
+      scale: 0.8
+      height: 0.05
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 7
+    cast:
+      prefab: {fileID: 4809171458859421548, guid: 4e91ed1a8efe7044785b9bd97a47d87f, type: 3}
+      scale: 0.25
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 8
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 1289543790355709915, guid: b99922c2f59b1a542bdd06ae8bee47ae, type: 3}
+      scale: 1
+      height: 0
+    loopAt: 0
+  - skill: 9
+    cast:
+      prefab: {fileID: 8378648546881499446, guid: 867c572a5be680d42a042d2349f10143, type: 3}
+      scale: 0.6
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 7957833072274404953, guid: 3355f6bfa6db8b24281b827de929694c, type: 3}
+      scale: 0.67
+      height: 0
+    loopAt: 0
+  - skill: 10
+    cast:
+      prefab: {fileID: 9017484664307500583, guid: 1245b8d2997d5b34fb1637be70a7eb05, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 11
+    cast:
+      prefab: {fileID: 2944396702758532163, guid: e190bf97c041e58448af6b043116cba0, type: 3}
+      scale: 0.42
+      height: 0.8
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 12
+    cast:
+      prefab: {fileID: 6126188424833946103, guid: a58aa9a78f2b45b45bb0f3e2e1e3ad3c, type: 3}
+      scale: 0.8
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 19
+    cast:
+      prefab: {fileID: 6126188424833946103, guid: a58aa9a78f2b45b45bb0f3e2e1e3ad3c, type: 3}
+      scale: 1
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 21
+    cast:
+      prefab: {fileID: 1171201465392465800, guid: 4aa9f30a28a77224ba84b2a2c334c71b, type: 3}
+      scale: 0.4
+      height: 1
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 22
+    cast:
+      prefab: {fileID: 689667626583958020, guid: 1336648bc1d8baf46a4515860950c9d4, type: 3}
+      scale: 0.6
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 23
+    cast:
+      prefab: {fileID: 2965222256817593503, guid: a164e676dbbd6e54587237e619372c98, type: 3}
+      scale: 0.6
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 26
+    cast:
+      prefab: {fileID: 8145502431507700120, guid: 000832214335ffd4782827d2a4510f4a, type: 3}
+      scale: 0.5
+      height: 1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 27
+    cast:
+      prefab: {fileID: 5610010966355794069, guid: 803ecf87f61d9fb4f84ba6319ba95c9c, type: 3}
+      scale: 0.3
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 28
+    cast:
+      prefab: {fileID: 3992058561654064293, guid: 13c990b8270c70b4c9f196019286028c, type: 3}
+      scale: 1.5
+      height: 0.1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 32
+    cast:
+      prefab: {fileID: 3367314013316085171, guid: 8b20002c2b69a9d44ab5bae8e1d923cd, type: 3}
+      scale: 0.5
+      height: 1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 33
+    cast:
+      prefab: {fileID: 1758473627833946668, guid: 9b21333b068a5084ba09535839bee3c8, type: 3}
+      scale: 0.4
+      height: 0.6
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 34
+    cast:
+      prefab: {fileID: 496913248247719083, guid: c483142edbf33dc4d9014c13724a0175, type: 3}
+      scale: 0.32
+      height: 1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 35
+    cast:
+      prefab: {fileID: 8378648546881499446, guid: 867c572a5be680d42a042d2349f10143, type: 3}
+      scale: 0.32
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 37
+    cast:
+      prefab: {fileID: 6823302871133167919, guid: 3138a83bedbd6ad4481ba0b061da2eb6, type: 3}
+      scale: 0.42
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 38
+    cast:
+      prefab: {fileID: 6126188424833946103, guid: a58aa9a78f2b45b45bb0f3e2e1e3ad3c, type: 3}
+      scale: 0.6
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 39
+    cast:
+      prefab: {fileID: 4994997792314849709, guid: 3dd50886582244645be87adb42aa8528, type: 3}
+      scale: 0.5
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 40
+    cast:
+      prefab: {fileID: 7761031033666763820, guid: 1eb833340b41fb444b576c4dced8d4dc, type: 3}
+      scale: 1
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 41
+    cast:
+      prefab: {fileID: 7155335147208632822, guid: 97c43495f80a3244fad1301dfafbe252, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 42
+    cast:
+      prefab: {fileID: 6823302871133167919, guid: 3138a83bedbd6ad4481ba0b061da2eb6, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 43
+    cast:
+      prefab: {fileID: 2944396702758532163, guid: e190bf97c041e58448af6b043116cba0, type: 3}
+      scale: 0.5
+      height: 0.7
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 44
+    cast:
+      prefab: {fileID: 4535006216103734310, guid: 98c4704d0fd7211449bcf5c451095a60, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 45
+    cast:
+      prefab: {fileID: 9017484664307500583, guid: 1245b8d2997d5b34fb1637be70a7eb05, type: 3}
+      scale: 0.65
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 13
+    cast:
+      prefab: {fileID: 3377181292992421420, guid: 48c5715f9603c3842a353516a8baefbb, type: 3}
+      scale: 0.45
+      height: 0.04
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 51
+    cast:
+      prefab: {fileID: 2944396702758532163, guid: e190bf97c041e58448af6b043116cba0, type: 3}
+      scale: 0.4
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 7986504087968017091, guid: 12a56ee4630040c4eb17ae9707ed4cef, type: 3}
+      scale: 0.5
+      height: 0.04
+    loopAt: 1
+  - skill: 50
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 3744133877081091469, guid: a2a060732547fe64581bb0cb3c2bdf1d, type: 3}
+      scale: 2
+      height: 0.04
+    loopAt: 1
+  - skill: 52
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 4932088507883938021, guid: 0e5709a7ddb77924090c112cf73bb98a, type: 3}
+      scale: 0.75
+      height: 0.04
+    loopAt: 1
+  - skill: 62
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 7986504087968017091, guid: 12a56ee4630040c4eb17ae9707ed4cef, type: 3}
+      scale: 1
+      height: 0.04
+    loopAt: 0
+  - skill: 67
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 3377181292992421420, guid: 48c5715f9603c3842a353516a8baefbb, type: 3}
+      scale: 2
+      height: 0.04
+    loopAt: 1
+  - skill: 54
+    cast:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 4718697377525663345, guid: 0d3a2dc2176fee345b9d92ac7a089808, type: 3}
+      scale: 0.45
+      height: 0
+    loopAt: 0
+  - skill: 48
+    cast:
+      prefab: {fileID: 3367314013316085171, guid: 8b20002c2b69a9d44ab5bae8e1d923cd, type: 3}
+      scale: 0.28
+      height: 0.9
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 47
+    cast:
+      prefab: {fileID: 7155335147208632822, guid: 97c43495f80a3244fad1301dfafbe252, type: 3}
+      scale: 0.65
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 53
+    cast:
+      prefab: {fileID: 9017484664307500583, guid: 1245b8d2997d5b34fb1637be70a7eb05, type: 3}
+      scale: 0.5
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 55
+    cast:
+      prefab: {fileID: 4535006216103734310, guid: 98c4704d0fd7211449bcf5c451095a60, type: 3}
+      scale: 0.4
+      height: 1
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 56
+    cast:
+      prefab: {fileID: 8230022441722461589, guid: 41494896fc96c9748b81d3356632794e, type: 3}
+      scale: 0.55
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 57
+    cast:
+      prefab: {fileID: 5610010966355794069, guid: 803ecf87f61d9fb4f84ba6319ba95c9c, type: 3}
+      scale: 0.35
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 58
+    cast:
+      prefab: {fileID: 952961124639765284, guid: 1095a5c9f65bfbe4383f63d5d1886c65, type: 3}
+      scale: 0.4
+      height: 1
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 59
+    cast:
+      prefab: {fileID: 7761031033666763820, guid: 1eb833340b41fb444b576c4dced8d4dc, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 60
+    cast:
+      prefab: {fileID: 689667626583958020, guid: 1336648bc1d8baf46a4515860950c9d4, type: 3}
+      scale: 0.85
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 61
+    cast:
+      prefab: {fileID: 4809171458859421548, guid: 4e91ed1a8efe7044785b9bd97a47d87f, type: 3}
+      scale: 0.25
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 63
+    cast:
+      prefab: {fileID: 4535006216103734310, guid: 98c4704d0fd7211449bcf5c451095a60, type: 3}
+      scale: 0.5
+      height: 1
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 64
+    cast:
+      prefab: {fileID: 4924508274929071776, guid: 0edef91621bb6b34384ccc9dbb98729c, type: 3}
+      scale: 0.5
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 65
+    cast:
+      prefab: {fileID: 6126188424833946103, guid: a58aa9a78f2b45b45bb0f3e2e1e3ad3c, type: 3}
+      scale: 0.55
+      height: 0
+    castAt: 1
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 68
+    cast:
+      prefab: {fileID: 4994997792314849709, guid: 3dd50886582244645be87adb42aa8528, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 66
+    cast:
+      prefab: {fileID: 4386588507499592971, guid: 48e196c36363e814bad43a44c92dc11b, type: 3}
+      scale: 0.4
+      height: 0.8
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 70
+    cast:
+      prefab: {fileID: 7761031033666763820, guid: 1eb833340b41fb444b576c4dced8d4dc, type: 3}
+      scale: 0.65
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  - skill: 71
+    cast:
+      prefab: {fileID: 7053385775836331393, guid: 354b6251e950209409c75ab984acf000, type: 3}
+      scale: 0.7
+      height: 0
+    castAt: 0
+    loop:
+      prefab: {fileID: 0}
+      scale: 0
+      height: 0
+    loopAt: 0
+  castTime: 0.72
+  spirit:
+    prefab: {fileID: 5607819269926399345, guid: 45e0f06c750176947862c10346226439, type: 3}
+    scale: 0.6
+    height: 1.2
+  stun:
+    prefab: {fileID: 7053385775836331393, guid: 354b6251e950209409c75ab984acf000, type: 3}
+    scale: 0.3
+    height: 0.1
+  blessed:
+    prefab: {fileID: 7155335147208632822, guid: 97c43495f80a3244fad1301dfafbe252, type: 3}
+    scale: 0.6
+    height: 0
+  slowed:
+    prefab: {fileID: 4932088507883938021, guid: 0e5709a7ddb77924090c112cf73bb98a, type: 3}
+    scale: 0.2
+    height: 0.05
+  controlled:
+    prefab: {fileID: 3377181292992421420, guid: 48c5715f9603c3842a353516a8baefbb, type: 3}
+    scale: 0.4
+    height: 0.05
+  arrow:
+    prefab: {fileID: 4843264061861414111, guid: 2003aab43efec834eaad74dacc54b2d1, type: 3}
+    scale: 1.42
+    height: 0
+  orb:
+    prefab: {fileID: 6577505826463342067, guid: 5a069bae923033f43b8b596e68d0fa3c, type: 3}
+    scale: 1
+    height: 0
+  orbTrail:
+    prefab: {fileID: 2790453049482571525, guid: c4af6be39e87b634d9e26d8ce65b529b, type: 3}
+    scale: 0.38
+    height: 0
+  physicalHit:
+    prefab: {fileID: 500345726442012828, guid: 50a810bfd70577b41a2d43ae0241ea2d, type: 3}
+    scale: 0.32
+    height: 0
+  holyHit:
+    prefab: {fileID: 2944396702758532163, guid: e190bf97c041e58448af6b043116cba0, type: 3}
+    scale: 0.27
+    height: 0
+  bleed:
+    prefab: {fileID: 8782009059513614302, guid: 171dda363e9efd94ca9bc63e38ca9658, type: 3}
+    scale: 0.22
+    height: 0
+  poison:
+    prefab: {fileID: 7428353199889976217, guid: 5b4f9bd7f869abf4a827f1d8e35d7af4, type: 3}
+    scale: 0.25
+    height: 0
+  shield:
+    prefab: {fileID: 6424583148328831481, guid: d2ffbc8b168cdf74a9dbb7c6c1cfdf2f, type: 3}
+    scale: 0.8
+    height: 0
+  mark:
+    prefab: {fileID: 6126188424833946103, guid: a58aa9a78f2b45b45bb0f3e2e1e3ad3c, type: 3}
+    scale: 0.34
+    height: 0
+  aim:
+    prefab: {fileID: 3377181292992421420, guid: 48c5715f9603c3842a353516a8baefbb, type: 3}
+    scale: 0.24
+    height: 0.06
+  image:
+    prefab: {fileID: 7131401307255788800, guid: 4d9a3b35b3bc07649b697df7fb497b6d, type: 3}
+    scale: 0.33
+    height: 0
+  friendlyWall:
+    prefab: {fileID: 1289543790355709915, guid: b99922c2f59b1a542bdd06ae8bee47ae, type: 3}
+    scale: 0.55
+    height: 0
+  enemyWall:
+    prefab: {fileID: 6287953604210959080, guid: 5156d6689efbccb4991059f3a5755566, type: 3}
+    scale: 0.55
+    height: 0
+  arcHit:
+    prefab: {fileID: 2965222256817593503, guid: a164e676dbbd6e54587237e619372c98, type: 3}
+    scale: 0.34
+    height: 0.95
+  selection: {fileID: 5063914366490314377, guid: 7ca55e20b215e4347bd84de78822a668, type: 3}
+  destination: {fileID: 6044037666520248651, guid: ea166b9c63ec28c4a9cae543eddd6f03, type: 3}
+  selectionSize: 1.6
+  selectionNativeSize: 4

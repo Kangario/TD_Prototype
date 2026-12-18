@@ -13,5 +13,16 @@ MonoBehaviour:
   m_Name: Bow
   m_EditorClassIdentifier: Assembly-CSharp::UnitAnimationSet
   controller: {fileID: 22100000, guid: c7b74f1240accba46ae5d93cacc7e482, type: 2}
+  weapon: 2
   walkSpeed: 1.1014994
-  runSpeed: 3.4596822
+  runSpeed: 3.4596837
+  blendSpeeds:
+  - 1.1014994
+  - 1.2587664
+  - 1.4484265
+  - 1.675841
+  - 1.9450896
+  - 2.2584062
+  - 2.6159418
+  - 3.0167348
+  - 3.4596837
